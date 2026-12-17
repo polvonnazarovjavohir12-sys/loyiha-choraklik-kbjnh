@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="uyga vazifa premetir yuza fprg"/>
+        <attribute name="authors" value="acer"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-15 11:10:58 "/>
+        <attribute name="created" value="YWNlcjtERVNLVE9QLUFPTVVNRzQ7MjAyNi0xMi0xNTsiMTA6NDc6MjAgIjsyNjg4"/>
+        <attribute name="edited" value="YWNlcjtERVNLVE9QLUFPTVVNRzQ7MjAyNi0xMi0xNTsiMTE6MTA6NTggIjsxOzI3OTg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, s, p" type="Integer" array="False" size=""/>
+            <output expression="&quot;eni kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;uzuligni kiriting&quot;" newline="True"/>
+            <input variable="b"/>
+            <assign variable="s" expression="a*b"/>
+            <assign variable="p" expression="2*(a+b)"/>
+            <output expression="&quot;yuza=&quot;&amp;s" newline="True"/>
+            <output expression="&quot;premetir=&quot;&amp;p" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
